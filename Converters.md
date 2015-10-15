@@ -1,0 +1,14 @@
+Retrofit is pluggable allowing different serialization formats and their libraries to be used for converting Java types to their HTTP representation and parsing HTTP entities back into Java types.
+
+These are called **converters**, and Retrofit includes a few first-party modules for popular frameworks:
+
+* [Gson](https://github.com/google/gson) - `com.squareup.retrofit:converter-gson`
+* [Jackson](http://wiki.fasterxml.com/JacksonHome) - `com.squareup.retrofit:converter-jackson`
+* [Moshi](https://github.com/square/moshi) - `com.squareup.retrofit:converter-moshi`
+* [Protobuf](https://developers.google.com/protocol-buffers/) - `com.squareup.retrofit:converter-protobuf`
+* [Wire](https://github.com/square/wire) - `com.squareup.retrofit:converter-wire`
+* [Simple Framework](http://simple.sourceforge.net/) - `com.squareup.retrofit:converter-simpleframework`
+
+Various third-party converters have been created by the community for other libraries and serialization formats:
+
+* TODO!
