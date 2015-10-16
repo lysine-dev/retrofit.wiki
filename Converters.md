@@ -11,4 +11,4 @@ These are called **converters**, and Retrofit includes a few first-party modules
 
 Various third-party converters have been created by the community for other libraries and serialization formats:
 
-* TODO!
+* [LoganSquare](https://github.com/aurae/retrofit-logansquare) - `com.github.aurae.retrofit:converter-logansquare`
