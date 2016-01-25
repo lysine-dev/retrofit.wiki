@@ -1,4 +1,4 @@
-Retrofit is pluggable allowing different execution mechanisms and their libraries to be used for performing the HTTP call.
+Retrofit is pluggable allowing different execution mechanisms and their libraries to be used for performing the HTTP call. This allows API requests to seamlessly compose with any existing threading model and/or task framework in the rest of your app.
 
 These are called **adapters**, and Retrofit includes a few first-party modules for popular frameworks:
 
