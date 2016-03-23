@@ -84,6 +84,59 @@ public class MobileController : ApiController
 }
 ```
 
+### Example 3
+
+**Interface**
+
+```java
+@POST("Api/imageupload.php")
+    Call<UploadResponse> uploadAsset(@Body RequestBody body);
+```
+
+** Retrofit 2**
+
+```java
+@OnClick(R.id.fabupload)
+    public void upload(){
+
+                   Toast.makeText(MainActivity.this, "click", Toast.LENGTH_SHORT).show();
+
+                    final RequestBody requestBody = new MultipartBody.Builder()
+                    .setType(MultipartBody.FORM)
+                     .addFormDataPart("title", "Square Logo")
+                            .addFormDataPart("aa","aa.jpg",
+                            RequestBody.create(MultipartBody.FORM, new File("/storage/sdcard0/Pictures/aa.jpg")))
+                            .addFormDataPart("bb","bb.jpg",
+                            RequestBody.create(MultipartBody.FORM, new File("/storage/sdcard0/Pictures/bb.jpg")))
+                    .build();
+
+                       //MultipartBody.Part part =  MultipartBody.Part.create(requestBody);
+
+
+
+
+        Call<UploadResponse> call  = uploadService.uploadAsset(requestBody);
+        call.enqueue(new Callback<UploadResponse>() {
+            @Override
+            public void onResponse(Call<UploadResponse> call, Response<UploadResponse> response) {
+
+                if (response.isSuccessful()) {
+
+                    Log.d(TAG, "onResponse: " + response.body().getMessage() + " size :" + response.body().getSize());
+
+                }
+            }
+
+            @Override
+            public void onFailure(Call<UploadResponse> call, Throwable t) {
+
+            }
+        });
+
+
+    }
+```
+
 Thanks to [PaijoRX](https://github.com/PaijoRX)
 
 ## More Samples?
