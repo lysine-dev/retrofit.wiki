@@ -1,4 +1,4 @@
-There are various Retrofit tutorials spread around the web and everyone is looking for help on different sites like Retrofit’s GitHub issues or Stackoverflow. Actually, there’s a tutorial series with **[more than Retrofit 47 guides](https://futurestud.io/blog/tag/retrofit)** available at **Future Studio**. Those guys are totally into Retrofit and help the community grow, make progress on problems and be awesome!
+There are various Retrofit tutorials spread around the web and everyone is looking for help on different sites like Retrofit’s GitHub issues or Stackoverflow. Actually, there’s a tutorial series with **[more than 47 Retrofit guides](https://futurestud.io/blog/retrofit-getting-started-and-android-client)** available at **Future Studio**. Those guys are totally into Retrofit and help the community grow, make progress on problems and be awesome!
 
 Find guides on topics like:
 
