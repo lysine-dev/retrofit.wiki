@@ -8,4 +8,5 @@ These are called **call adapters**, and Retrofit includes a few first-party modu
 
 Various third-party adapters have been created by the community for other libraries:
 
-**Coming soon!**
+ * [Bolts](https://github.com/zeng1990java/retrofit-bolts-call-adapter)
+ * [Agera](https://github.com/drakeet/retrofit-agera-call-adapter)
