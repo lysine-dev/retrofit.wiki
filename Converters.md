@@ -7,7 +7,7 @@ These are called **converters**, and Retrofit includes a few first-party modules
 * [Moshi](https://github.com/square/moshi) - `com.squareup.retrofit2:converter-moshi`
 * [Protobuf](https://developers.google.com/protocol-buffers/) - `com.squareup.retrofit2:converter-protobuf`
 * [Wire](https://github.com/square/wire) - `com.squareup.retrofit2:converter-wire`
-* [Simple Framework](http://simple.sourceforge.net/) - `com.squareup.retrofit2:converter-simpleframework`
+* [Simple Framework](http://simple.sourceforge.net/) - `com.squareup.retrofit2:converter-simplexml`
 * Scalars - `com.squareup.retrofit2:converter-scalars`
 
 Various third-party converters have been created by the community for other libraries and serialization formats:
