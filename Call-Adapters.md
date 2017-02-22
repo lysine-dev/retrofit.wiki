@@ -5,7 +5,7 @@ These are called **call adapters**, and Retrofit includes a few first-party modu
 * [RxJava `Observable` & `Single`](https://github.com/ReactiveX/RxJava/) - `com.squareup.retrofit2:adapter-rxjava`
 * [RxJava2 `Observable`, `Flowable`, `Single`, `Completable` & `Maybe`](https://github.com/ReactiveX/RxJava/) - `com.squareup.retrofit2:adapter-rxjava2`
 * [Guava `ListenableFuture`](https://github.com/google/guava/) - `com.squareup.retrofit2:adapter-guava`
-* [Java 8 `CompleteableFuture`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html) - `com.squareup.retrofit2:adapter-java8`
+* [Java 8 `CompletableFuture`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html) - `com.squareup.retrofit2:adapter-java8`
 
 Various third-party adapters have been created by the community for other libraries:
 
