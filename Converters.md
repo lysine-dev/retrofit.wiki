@@ -15,7 +15,7 @@ Two _delegating_ converters are also provided:
 * Guava's `Optional<T>` - `com.squareup.retrofit2:converter-guava`
 * Java 8's `Optional<T>` - `com.squareup.retrofit2:converter-java8`
 
-These differ from the normal converters in that they don't actually convert bytes to object. Instead, they delgate to a normal converter for that and then wrap the optionally-nullable resulting value into an `Optional`.
+These differ from the normal converters in that they don't actually convert bytes to object. Instead, they delegate to a normal converter for that and then wrap the optionally-nullable resulting value into an `Optional`.
 
 Various third-party converters have been created by the community for other libraries and serialization formats:
 
