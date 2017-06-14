@@ -3,7 +3,7 @@ Retrofit is pluggable allowing different serialization formats and their librari
 These are called **converters**, and Retrofit includes a few first-party modules for popular frameworks:
 
 * [Gson](https://github.com/google/gson) - `com.squareup.retrofit2:converter-gson`
-* [Jackson](http://wiki.fasterxml.com/JacksonHome) - `com.squareup.retrofit2:converter-jackson`
+* [Jackson](https://github.com/FasterXML/jackson-dataformat-xml) - `com.squareup.retrofit2:converter-jackson`
 * [Moshi](https://github.com/square/moshi) - `com.squareup.retrofit2:converter-moshi`
 * [Protobuf](https://developers.google.com/protocol-buffers/) - `com.squareup.retrofit2:converter-protobuf`
 * [Wire](https://github.com/square/wire) - `com.squareup.retrofit2:converter-wire`
