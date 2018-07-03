@@ -8,7 +8,7 @@ Find guides on topics like:
 - [Upload](https://futurestud.io/blog/retrofit-2-how-to-upload-files-to-server) & [download](https://futurestud.io/blog/retrofit-2-how-to-download-files-from-server) files
 - [Improve your development and debugging flow](https://futurestud.io/blog/retrofit-2-how-to-change-api-base-url-at-runtime-2)
  to test your app against multiple environments- and many more!
-- [Error Handling](https://futurestud.io/blog/retrofit-2-simple-error-handling)
+- [Error Handling](https://futurestud.io/tutorials/retrofit-2-simple-error-handling)
 
 You’ll find a lot more guides on various topics, have a look and benefit from  all the solutions.
 
