@@ -8,7 +8,7 @@ These are called **converters**, and Retrofit includes a few first-party modules
 * [Protobuf](https://developers.google.com/protocol-buffers/) - `com.squareup.retrofit2:converter-protobuf`
 * [Wire](https://github.com/square/wire) - `com.squareup.retrofit2:converter-wire`
 * [Simple Framework](http://simple.sourceforge.net/) - `com.squareup.retrofit2:converter-simplexml`
-* Scalars - `com.squareup.retrofit2:converter-scalars`
+* [Scalars](https://github.com/square/retrofit/tree/master/retrofit-converters/scalars) - `com.squareup.retrofit2:converter-scalars`
 
 Two _delegating_ converters are also provided:
 
