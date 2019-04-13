@@ -1,0 +1,1 @@
+https://github.com/square/picasso/issues/2080#issuecomment-479081232
