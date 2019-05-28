@@ -1,1 +1,0 @@
-This repo is vulnerable to Publicly Editable Wiki Bug ~ Rajesh (https://github.com/rajeshmajumdar)
