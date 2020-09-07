@@ -11,3 +11,4 @@ Various third-party adapters have been created by the community for other librar
 
  * [Bolts](https://github.com/zeng1990java/retrofit-bolts-call-adapter)
  * [Agera](https://github.com/drakeet/retrofit-agera-call-adapter)
+ * [Project Reactor](https://github.com/JakeWharton/retrofit2-reactor-adapter)
