@@ -27,3 +27,4 @@ Various third-party converters have been created by the community for other libr
 * [jspoon](https://github.com/DroidsOnRoids/jspoon/tree/master/retrofit-converter-jspoon) (HTML)- `pl.droidsonroids.retrofit2:converter-jspoon`
 * [Fruit](https://github.com/ghuiii/Fruit/tree/master/converter-retrofit) - `me.ghui:fruit-converter-retrofit`
 * [kotlinx.serialization](https://github.com/JakeWharton/retrofit2-kotlinx-serialization-converter/) - `com.jakewharton.retrofit:retrofit2-kotlinx-serialization-converter`
+* [JakartaEE JsonB](https://github.com/cchacin/jsonb-retrofit-converter/) - `io.github.cchacin:jsonb-retrofit-converter`
