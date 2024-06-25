@@ -9,6 +9,7 @@ These are called **converters**, and Retrofit includes a few first-party modules
 * [Wire](https://github.com/square/wire) - `com.squareup.retrofit2:converter-wire`
 * [Simple Framework](http://simple.sourceforge.net/) - `com.squareup.retrofit2:converter-simplexml`
 * [Scalars](https://github.com/square/retrofit/tree/master/retrofit-converters/scalars) - `com.squareup.retrofit2:converter-scalars`
+* [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) - `com.squareup.retrofit2:converter-kotlinx-serialization`
 
 Two _delegating_ converters are also provided:
 
@@ -26,5 +27,4 @@ Various third-party converters have been created by the community for other libr
 * [Thrifty](https://github.com/infinum/thrifty-retrofit-converter) - `co.infinum:retrofit-converter-thrifty`
 * [jspoon](https://github.com/DroidsOnRoids/jspoon/tree/master/retrofit-converter-jspoon) (HTML)- `pl.droidsonroids.retrofit2:converter-jspoon`
 * [Fruit](https://github.com/ghuiii/Fruit/tree/master/converter-retrofit) - `me.ghui:fruit-converter-retrofit`
-* [kotlinx.serialization](https://github.com/JakeWharton/retrofit2-kotlinx-serialization-converter/) - `com.jakewharton.retrofit:retrofit2-kotlinx-serialization-converter`
 * [JakartaEE JsonB](https://github.com/cchacin/jsonb-retrofit-converter/) - `io.github.cchacin:jsonb-retrofit-converter`
