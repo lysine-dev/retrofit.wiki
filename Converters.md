@@ -20,7 +20,7 @@ These differ from the normal converters in that they don't actually convert byte
 
 Various third-party converters have been created by the community for other libraries and serialization formats:
 
-* [MessagePack](https://github.com/komamitsu/retrofit-converter-msgpack) - `org.komamitsu:retrofit-converter-msgpack:1.1.0`
+* [MessagePack](https://github.com/komamitsu/retrofit-converter-msgpack) - `org.komamitsu:retrofit-converter-msgpack`
 * [LoganSquare](https://github.com/aurae/retrofit-logansquare) - `com.github.aurae.retrofit2:converter-logansquare`
 * [FastJson](https://github.com/ZYRzyr/FastJsonConverter) - `com.github.ZYRzyr:FastJsonConverter`
 * [FastJson](https://github.com/ligboy/retrofit-converter-fastjson) - `org.ligboy.retrofit2:converter-fastjson` or `org.ligboy.retrofit2:converter-fastjson-android`
